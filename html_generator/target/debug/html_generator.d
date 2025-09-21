@@ -1,0 +1,1 @@
+/home/viktor/Стільниця/wasm_projects/html_generator/target/debug/html_generator: /home/viktor/Стільниця/wasm_projects/html_generator/src/lib.rs /home/viktor/Стільниця/wasm_projects/html_generator/src/main.rs

@@ -1,0 +1,1 @@
+/home/viktor/Стільниця/wasm_projects/html_generator/target/wasm32-wasip1/release/html_generator.wasm: /home/viktor/Стільниця/wasm_projects/html_generator/src/lib.rs /home/viktor/Стільниця/wasm_projects/html_generator/src/main.rs
